@@ -1,0 +1,33 @@
+
+> ms10shop-frontend@1.0.0 dev
+> next dev
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\nizar\Desktop\MS10\MS10shop\package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * C:\Users\nizar\Desktop\MS10\MS10shop\frontend\package-lock.json
+
+   ▲ Next.js 15.5.21
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.11.106:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 6.4s (1705 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 12599ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 4.8s (1710 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET /images/grid.svg 404 in 7873ms
+ GET / 200 in 217ms
+ GET /images/grid.svg 404 in 210ms
+ ○ Compiling /shop ...
+ ✓ Compiled /shop in 1031ms (1725 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET /shop?isNew=true 200 in 1284ms
+ GET /shop?isNew=true 200 in 61ms
+ GET /shop?isSale=true 200 in 38ms
